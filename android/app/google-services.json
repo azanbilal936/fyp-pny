@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "667092900901",
+    "firebase_url": "https://workoutcompanion-34d14-default-rtdb.firebaseio.com",
+    "project_id": "workoutcompanion-34d14",
+    "storage_bucket": "workoutcompanion-34d14.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:667092900901:android:2fed085732d03efd99b3cc",
+        "android_client_info": {
+          "package_name": "com.pny.fyp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "667092900901-b1tmrdhbvs4h0cbk17u0lv831h0prvg5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUzopY_XBMYCsVS3UXlW_Yj-6F5HsX5tQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "667092900901-b1tmrdhbvs4h0cbk17u0lv831h0prvg5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
